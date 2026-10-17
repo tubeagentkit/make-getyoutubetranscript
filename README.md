@@ -17,4 +17,7 @@ The connection takes an API key from [getyoutubetranscript.com/developers](https
 - `src/connection.*.json`: API key connection
 - `src/modules/<module>.<section>.json`: module api, parameters, interface and samples
 - `deploy.mjs`: creates or updates the app through the Make API (`MAKE_API_TOKEN=... node deploy.mjs`)
-- `test-run.mjs`, `test-run2.mjs`, `run-scenario.mjs`, `rerun.mjs`: build and run the review test scenarios
+
+## License
+
+MIT, see [LICENSE](./LICENSE).
