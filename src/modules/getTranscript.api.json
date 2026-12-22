@@ -7,6 +7,9 @@
     "timestamps": "{{if(parameters.timestamps, 'true', 'false')}}"
   },
   "response": {
-    "output": "{{body.data}}"
+    "output": {
+      "{{...}}": "{{body.data}}",
+      "fetched_at": "{{parseDate(body.data.fetched_at, 'YYYY-MM-DDTHH:mm:ss.SSSZ')}}"
+    }
   }
 }

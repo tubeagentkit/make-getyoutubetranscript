@@ -1,11 +1,13 @@
-# GetYouTubeTranscript
+# GYT Transcripts
+
+The Make app for the GetYouTubeTranscript API.
 
 Get YouTube transcripts with timestamps, search YouTube, and list a channel's videos, each in a single request.
 
 ## Connect
 
 1. Create an API key at [getyoutubetranscript.com/developers](https://getyoutubetranscript.com/developers). The free tier needs no card.
-2. In Make, add any GetYouTubeTranscript module, click **Add** next to Connection, and paste the key.
+2. In Make, add any GYT Transcripts module, click **Add** next to Connection, and paste the key.
 
 Each successful request uses 1 credit. Failed requests are not charged.
 

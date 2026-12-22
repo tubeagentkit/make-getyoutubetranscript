@@ -4,9 +4,13 @@
   { "name": "author_name", "type": "text", "label": "Channel name" },
   { "name": "author_url", "type": "url", "label": "Channel URL" },
   { "name": "language_code", "type": "text", "label": "Language" },
+  { "name": "requested_language", "type": "text", "label": "Requested language" },
+  { "name": "caption_type", "type": "text", "label": "Caption type" },
   { "name": "transcript", "type": "text", "label": "Transcript" },
   { "name": "word_count", "type": "uinteger", "label": "Word count" },
   { "name": "thumbnail_url", "type": "url", "label": "Thumbnail URL" },
+  { "name": "cached", "type": "boolean", "label": "Cached" },
+  { "name": "fetched_at", "type": "date", "label": "Fetched at" },
   { "name": "segments", "type": "array", "label": "Segments", "spec": { "type": "collection", "spec": [
     { "name": "start", "type": "number", "label": "Start (seconds)" },
     { "name": "duration", "type": "number", "label": "Duration (seconds)" },

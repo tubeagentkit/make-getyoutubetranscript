@@ -82,5 +82,13 @@
         "label": "Animated thumbnail URL"
       }
     ]
+  },
+  {
+    "name": "extensions",
+    "type": "array",
+    "label": "Extensions",
+    "spec": {
+      "type": "text"
+    }
   }
 ]

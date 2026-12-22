@@ -1,6 +1,6 @@
 # GetYouTubeTranscript for Make
 
-Custom app for [Make](https://www.make.com) that wraps the [GetYouTubeTranscript](https://getyoutubetranscript.com) API.
+Custom app for [Make](https://www.make.com) that wraps the [GetYouTubeTranscript](https://getyoutubetranscript.com) API. In Make the app is named **GYT Transcripts**.
 
 Modules:
 
@@ -15,7 +15,7 @@ The connection takes an API key from [getyoutubetranscript.com/developers](https
 
 - `src/base.json`: base URL, auth header, error messages, log sanitization
 - `src/connection.*.json`: API key connection
-- `src/modules/<module>.<section>.json`: module api, parameters, interface and samples
+- `src/modules/<module>.<section>.json`: module api, expect (mappable inputs), interface and samples
 - `deploy.mjs`: creates or updates the app through the Make API (`MAKE_API_TOKEN=... node deploy.mjs`)
 
 ## License
